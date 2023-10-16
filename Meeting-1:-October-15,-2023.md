@@ -12,4 +12,5 @@
 
 
 ### Prepared Questions: 
-#48 Where would product information come from? Is a database/dataset of barcodes - product info provided to us or does it connect to the internet? 
+#### Issue [48](../Issues/48) 
+Where would product information come from? Is a database/dataset of barcodes - product info provided to us or does it connect to the internet? 
