@@ -1,1 +1,1 @@
-# Product Part 2 UI Storyboard and Mockup
+# Project Part 2 UI Storyboard and Mockup
