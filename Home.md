@@ -12,3 +12,8 @@ Welcome to Boeing301House
 | Wilson Kuang    | wkuang   |
 | Andrew Chan     | ajchan   |
 | Kevin Yu        | seongeun |
+---
+# Project Part 2 Deliverables
+- [Use Case Specification](/PART-2:-PRODUCT-BACKLOG)
+- [UML Diagram](/PART-2:-UML-DIAGRAM)
+- [Storyboard and Mockup](/PART-2:-UI-STORYBOARD-MOCKUP)
