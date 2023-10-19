@@ -18,6 +18,40 @@
 | Should link to the add and edit buttons in the main activity| MainActivity |
 | Adding should also be able to use the camera and scan QR codes | ScanSerialNumberFragment and ScanBarcodeFragment |
 
+# ItemListActivity
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Should show our item list and how other sorting and filtering functionalities related to it |  |
+| Should be able to see item details | ViewItemDetailsFragment |
+| User should be able to sort items through the sort menu (drop down..) | SortMenuFragment |
+| User should also be able to filter items | FilterMenuFragment |
+
+# ViewItemDetailsFragment
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Opens the details of a item |  |
+
+# SortMenuFragment
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Sort the items through a sorting menu |  |
+
+# FilterMenuFragment
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Filter the item list based on the selected filters |  |
+| User should be able to select multiple filters at once from filter menu |  |
+
+# FilterDateFragment
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Allow users to filter by date | FilterMenuFragment |
+
+
+
+
+
+
 # Login/SignupActivity
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
@@ -25,6 +59,15 @@
 | Users should be able to enter their own user and password to log in |  |
 | Saves users profiles to firebase |  ProfileFragment |
 | If they don't have an account then there should be a button to create a account |  |
+
+# ProfileFragment
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Displays the users profiles |  |
+| Allows for users to update profiles | |
+
+### DO REST OF PROFILES BELOW THERES TOO MANY
+
 
 
 
