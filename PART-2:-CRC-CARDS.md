@@ -126,5 +126,5 @@
 
 # ScannableBarcode
 | Responsibility  | Collaborator |
-| ------------- | ------------- ||
+| ------------- | ------------- |
 | Gets a scannable barcode from an item ID number |  |
