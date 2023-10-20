@@ -47,10 +47,20 @@
 | ------------- | ------------- |
 | Allow users to filter by date | FilterMenuFragment |
 
+# EditDateFragment
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Allow users to edit date |  |
 
+# ScanSerialNumberFragment
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Allow users to scan a serial number |  |
 
-
-
+# ScanBarcodeFragment
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Allow users to scan a barcode |  |
 
 # Login/SignupActivity
 | Responsibility  | Collaborator |
@@ -64,46 +74,47 @@
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
 | Displays the users profiles |  |
-| Allows for users to update profiles | |
-
-### DO REST OF PROFILES BELOW THERES TOO MANY
+| Allows for users to update profiles | Profile |
 
 # Profile
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
-| Hold the unique id of each profile |  |
-| Possibly each profile should have its own data base so we can store their own data separately |  |
+| Holds a profile's unique inventory | Inventory |
+| Creates and manages tags to add to their items in inventory | TagList |
 
-# inventory
+# Inventory
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
-| Contains the items, item count, filter and sort controls | FilterController and SortMenuFragment |
-
-# FilterController 
-| Responsibility  | Collaborator |
-| ------------- | ------------- |
-| Adds the filter to the list of items|  |
-
-# SortMenuFragment 
-| Responsibility  | Collaborator |
-| ------------- | ------------- |
-| Sorts the items list by the selection |  |
-
-# Item
-| Responsibility  | Collaborator |
-| ------------- | ------------- |
-| Should be able to hold multiple images, texts, date added, tags, bar code, and id of each item |  |
-| Should allow user to easily keep track of each item they add |
-| Tags should be able to identify with each item | TagList |
-| Bar code is unique to each item | Barcode |
+| Contains filter controls | FilterController |
+| Contains sort controls | SortController |
+| Manages items | Item |
 
 # TagList
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
-| Add tags to a item |  |
-| Be able to delete a tag from a item |  |
+| Add and delete tags from an item | Item |
 
-# ScanableSerialNumber
+# Item
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Holds item picture |  |
+| Holds item description |  |
+| Holds item date |  |
+| Holds tags associated with item |  |
+| Holds unique item barcode | Barcode |
+| Holds unique item id number |  |
+
+# FilterController
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Allows user to filter inventory items | MainActivity |
+
+# SortMenuFragment
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Allows user to sort inventory items through menu | MainActivity  |
+
+# ScannableSerialNumber
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
 | Interface to get each serial number of a item |  |
@@ -111,23 +122,9 @@
 # Barcode
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
-| Generate for unique number for each item |  |
+| Takes ID number from Item to use in ScannableBarcode | ScannableBarcode |
 
 # ScannableBarcode
 | Responsibility  | Collaborator |
-| ------------- | ------------- |
-| Holds methods to be implemented in the Barcode class |  |
-| 
-
-
-
-
-
-
-
-
-
-
-
-
-
+| ------------- | ------------- ||
+| Gets a scannable barcode from an item ID number |  |
