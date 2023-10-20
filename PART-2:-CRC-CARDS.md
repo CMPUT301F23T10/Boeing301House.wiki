@@ -65,7 +65,7 @@
 # setUpProfileActivity
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
-| Generate Unique user id during login |  Profile \\\n MainActivity |
+| Generate Unique user id during login |  Profile <br> MainActivity |
 
 # ProfileFragment
 | Responsibility  | Collaborator |
