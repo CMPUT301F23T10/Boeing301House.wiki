@@ -68,6 +68,66 @@
 
 ### DO REST OF PROFILES BELOW THERES TOO MANY
 
+# Profile
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Hold the unique id of each profile |  |
+| Possibly each profile should have its own data base so we can store their own data separately |  |
+
+# inventory
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Contains the items, item count, filter and sort controls | FilterController and SortMenuFragment |
+
+# FilterController 
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Adds the filter to the list of items|  |
+
+# SortMenuFragment 
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Sorts the items list by the selection |  |
+
+# Item
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Should be able to hold multiple images, texts, date added, tags, bar code, and id of each item |  |
+| Should allow user to easily keep track of each item they add |
+| Tags should be able to identify with each item | TagList |
+| Bar code is unique to each item | Barcode |
+
+# TagList
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Add tags to a item |  |
+| Be able to delete a tag from a item |  |
+
+# ScanableSerialNumber
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Interface to get each serial number of a item |  |
+
+# Barcode
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Generate for unique number for each item |  |
+
+# ScannableBarcode
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Holds methods to be implemented in the Barcode class |  |
+| 
+
+
+
+
+
+
+
+
+
+
 
 
 
