@@ -62,13 +62,10 @@
 | ------------- | ------------- |
 | Allow users to scan a barcode |  |
 
-# Login/SignupActivity
+# setUpProfileActivity
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
-| Display the username and password text boxes for users |  |
-| Users should be able to enter their own user and password to log in |  |
-| Saves users profiles to firebase |  ProfileFragment |
-| If they don't have an account then there should be a button to create a account |  |
+| Generate Unique user id during login |  Profile \\\n Main Activity |
 
 # ProfileFragment
 | Responsibility  | Collaborator |
@@ -79,6 +76,7 @@
 # Profile
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
+| Contains user's user id | setUpProfileActivity |
 | Holds a profile's unique inventory | Inventory |
 | Creates and manages tags to add to their items in inventory | TagList |
 
