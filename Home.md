@@ -18,3 +18,8 @@ Welcome to Boeing301House
 - [UML Diagram](../wiki/PART-2:-UML-DIAGRAM)
 - [CRC Cards](../wiki/PART-2:-CRC-CARDS)
 - [Storyboard and Mockup](../wiki/PART-2:-UI-STORYBOARD-MOCKUP)
+
+
+
+---
+[Google Java Standard](https://google.github.io/styleguide/javaguide.html) Used
