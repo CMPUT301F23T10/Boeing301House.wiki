@@ -20,6 +20,8 @@ Welcome to Boeing301House
 - [Storyboard and Mockup](../wiki/PART-2:-UI-STORYBOARD-MOCKUP)
 
 
+---
+# Project Part 3 Deliverables
 
 ---
 [Google Java Standard](https://google.github.io/styleguide/javaguide.html) Used
