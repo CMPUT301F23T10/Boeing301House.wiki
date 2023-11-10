@@ -3,44 +3,57 @@
 # MainActivity
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
-| Bring all our functionality together  |   |
-| Create our views  |  |
-| Show log in page and profile page | UserProfileActivity |
+| Show log in page | UserProfileActivity |
 | Display the list of items and the total cost | ItemListActivity |
-| Have the view, delete, and camera/photo options | AddEditItemFragment |
+
+# setUpProfileActivity (NOT YET IMPLEMENTED)
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Generate Unique user id during login | Profile <br> MainActivity |
+
+# Profile (NOT YET IMPLEMENTED)
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Contains user's user id | setUpProfileActivity |
+| Holds a profile's unique inventory | Inventory |
+| Creates and manages tags to add to their items in inventory | TagList |
 
 # AddEditItemFragment
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
-| The main functionality of add and edit | |
-| Should change the displayed data on the main activity by editing the list view | MainActivity |
-| Allows users to create new items and edit them | |
-| Should link to the add button in the main activity | MainActivity |
-| Should link to the edit button in the itemview activity | ItemViewActivity |
+| Should change the displayed data on the item by editing the item view and in turn list view | ItemListActivity and ItemViewActivity |
 | Adding should also be able to use the camera and scan QR codes | ScanSerialNumberFragment and ScanBarcodeFragment |
+| Changes Item object properties | Item |
 
 # ItemListActivity
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
-| Should show our item list and how other sorting and filtering functionalities related to it |  |
 | Should be able to see item details | ItemViewActivity |
-| User should be able to sort items through the sort menu (drop down..) | SortMenuFragment |
+| User should be able to sort items through the sort menu (drop down..) | SortFragment |
 | User should also be able to filter items by date | FilterFragment |
-| User should be able to filter items by search | |
+| User should be able to check out their profile | UserProfileActivity |
+| User should be able to filter by description or make using search bar | Itself |
+| User should be able to add a new Item | AddEditItemFragment |
+| User should be able to long press to delete or add tags to multiple items at once | Itself |
 
 # ItemViewActivity
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
-| Opens the details of a item | |
-| User can go back to main page with back button | MainActivity |
+| User can go back to main page with back button | ItemListActivity |
 | User can edit details of current selected item using edit button | AddEditItemFragment |
-| User can delete current selected item | |
+| User can delete current selected item | Itself |
 
-# SortMenuFragment (NOT YET IMPLEMENTED)
+# UserProfileActivity 
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
-| Sort the items through a sorting menu |  |
+| User can update username | Firebase |
+| User can exit back to main page | ItemListActivity |
 
+# SortFragment
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Sorts ItemListActivity given the sort type specified by user | ItemListActivity |
+| Check Item object to determine Item attributes to be ordered | Item |
 
 # FilterMenuFragment (UNUSED)
 | Responsibility  | Collaborator |
@@ -51,41 +64,13 @@
 # FilterFragment
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
-| Allow users to filter by date | |
+| Filters ItemListActivity given the date range specified by user | ItemListActivity |
+| Check Item object to determine Item date to be ordered | Item |
 
 # EditDateFragment (UNUSED)
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
 | Allow users to edit date |  |
-
-# ScanSerialNumberFragment (NOT YET IMPLEMENTED)
-| Responsibility  | Collaborator |
-| ------------- | ------------- |
-| Allow users to scan a serial number |  |
-
-# ScanBarcodeFragment (NOT YET IMPLEMENTED)
-| Responsibility  | Collaborator |
-| ------------- | ------------- |
-| Allow users to scan a barcode |  |
-
-# setUpProfileActivity (NOT YET IMPLEMENTED)
-| Responsibility  | Collaborator |
-| ------------- | ------------- |
-| Generate Unique user id during login | Profile <br> MainActivity |
-
-# UserProfileActivity 
-| Responsibility  | Collaborator |
-| ------------- | ------------- |
-| Displays the users profiles |  |
-| Allows for users to update username | |
-| User can exit back to mainactivity | MainActivity |
-
-# Profile (NOT YET IMPLEMENTED)
-| Responsibility  | Collaborator |
-| ------------- | ------------- |
-| Contains user's user id | setUpProfileActivity |
-| Holds a profile's unique inventory | Inventory |
-| Creates and manages tags to add to their items in inventory | TagList |
 
 # Inventory (NOT YET IMPLEMENTED)
 | Responsibility  | Collaborator |
@@ -94,10 +79,12 @@
 | Contains sort controls | SortController |
 | Manages items | Item |
 
-# TagsFragment (NOT YET IMPLEMENTED)
+# TagsFragment
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
 | Add and delete tags from an item | Item |
+| Back button to return to ItemListActivity (if using long press mode) | ItemListActivity |
+| Back button to return to ItemViewActivity (if adding/editing an item) | ItemViewActivity |
 
 # Item (PARTIALLY IMPLEMENTED)
 | Responsibility  | Collaborator |
@@ -116,16 +103,6 @@
 | Holds unique item barcode | Barcode |
 | Holds unique item id number |  |
 
-# FilterController (NOT YET IMPLEMENTED)
-| Responsibility  | Collaborator |
-| ------------- | ------------- |
-| Allows user to filter inventory items | MainActivity |
-
-# SortMenuFragment (NOT YET IMPLEMENTED)
-| Responsibility  | Collaborator |
-| ------------- | ------------- |
-| Allows user to sort inventory items through menu | MainActivity  |
-
 # ScannableSerialNumber (NOT YET IMPLEMENTED)
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
@@ -140,3 +117,13 @@
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
 | Gets a scannable barcode from an item ID number |  AddEditItemFragment |
+
+# ScanSerialNumberFragment (NOT YET IMPLEMENTED)
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Allow users to scan a serial number |  |
+
+# ScanBarcodeFragment (NOT YET IMPLEMENTED)
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Allow users to scan a barcode |  |
