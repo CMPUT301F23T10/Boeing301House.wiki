@@ -36,7 +36,70 @@
 | User can edit details of current selected item using edit button | AddEditItemFragment |
 | User can delete current selected item | |
 
-# Item
+# SortMenuFragment (NOT YET IMPLEMENTED)
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Sort the items through a sorting menu |  |
+
+
+# FilterMenuFragment (UNUSED)
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Filter the item list based on the selected filters |  |
+| User should be able to select multiple filters at once from filter menu |  |
+
+# FilterFragment
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Allow users to filter by date | |
+
+# EditDateFragment (UNUSED)
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Allow users to edit date |  |
+
+# ScanSerialNumberFragment (NOT YET IMPLEMENTED)
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Allow users to scan a serial number |  |
+
+# ScanBarcodeFragment (NOT YET IMPLEMENTED)
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Allow users to scan a barcode |  |
+
+# setUpProfileActivity (NOT YET IMPLEMENTED)
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Generate Unique user id during login | Profile <br> MainActivity |
+
+# UserProfileActivity 
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Displays the users profiles |  |
+| Allows for users to update username | |
+| User can exit back to mainactivity | MainActivity |
+
+# Profile (NOT YET IMPLEMENTED)
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Contains user's user id | setUpProfileActivity |
+| Holds a profile's unique inventory | Inventory |
+| Creates and manages tags to add to their items in inventory | TagList |
+
+# Inventory (NOT YET IMPLEMENTED)
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Contains filter controls | FilterController |
+| Contains sort controls | SortController |
+| Manages items | Item |
+
+# TagsFragment (NOT YET IMPLEMENTED)
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Add and delete tags from an item | Item |
+
+# Item (PARTIALLY IMPLEMENTED)
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
 | Class that represents a item object | |
@@ -48,101 +111,32 @@
 | Holds item date | |
 | Holds item serial number | |
 | Holds item comment | |
-| Holds item id | |
-
-# SortMenuFragment
-| Responsibility  | Collaborator |
-| ------------- | ------------- |
-| Sort the items through a sorting menu |  |
-
-//# FilterMenuFragment
-//| Responsibility  | Collaborator |
-//| ------------- | ------------- |
-//| Filter the item list based on the selected filters |  |
-//| User should be able to select multiple filters at once from filter menu |  |
-
-# FilterFragment
-| Responsibility  | Collaborator |
-| ------------- | ------------- |
-| Allow users to filter by date | |
-
-//# EditDateFragment
-//| Responsibility  | Collaborator |
-//| ------------- | ------------- |
-//| Allow users to edit date |  |
-
-# ScanSerialNumberFragment
-| Responsibility  | Collaborator |
-| ------------- | ------------- |
-| Allow users to scan a serial number |  |
-
-# ScanBarcodeFragment
-| Responsibility  | Collaborator |
-| ------------- | ------------- |
-| Allow users to scan a barcode |  |
-
-# setUpProfileActivity
-| Responsibility  | Collaborator |
-| ------------- | ------------- |
-| Generate Unique user id during login | Profile <br> MainActivity |
-
-# UserProfileActivity
-| Responsibility  | Collaborator |
-| ------------- | ------------- |
-| Displays the users profiles |  |
-| Allows for users to update username | |
-| User can exit back to mainactivity | MainActivity |
-
-# Profile
-| Responsibility  | Collaborator |
-| ------------- | ------------- |
-| Contains user's user id | setUpProfileActivity |
-| Holds a profile's unique inventory | Inventory |
-| Creates and manages tags to add to their items in inventory | TagList |
-
-# Inventory
-| Responsibility  | Collaborator |
-| ------------- | ------------- |
-| Contains filter controls | FilterController |
-| Contains sort controls | SortController |
-| Manages items | Item |
-
-# TagsFragment
-| Responsibility  | Collaborator |
-| ------------- | ------------- |
-| Add and delete tags from an item | Item |
-
-# Item
-| Responsibility  | Collaborator |
-| ------------- | ------------- |
 | Holds item picture |  |
-| Holds item description |  |
-| Holds item date |  |
 | Holds tags associated with item |  |
 | Holds unique item barcode | Barcode |
 | Holds unique item id number |  |
 
-# FilterController
+# FilterController (NOT YET IMPLEMENTED)
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
 | Allows user to filter inventory items | MainActivity |
 
-# SortMenuFragment
+# SortMenuFragment (NOT YET IMPLEMENTED)
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
 | Allows user to sort inventory items through menu | MainActivity  |
 
-# ScannableSerialNumber
+# ScannableSerialNumber (NOT YET IMPLEMENTED)
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
 | Interface to get each serial number of a item |  |
 
-# Barcode
+# Barcode (NOT YET IMPLEMENTED)
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
 | Takes ID number from Item to use in ScannableBarcode | ScannableBarcode |
 
-# ScannableBarcode
+# ScannableBarcode (NOT YET IMPLEMENTED)
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
 | Gets a scannable barcode from an item ID number |  AddEditItemFragment |
