@@ -108,22 +108,22 @@
 | ------------- | ------------- |
 | Interface to get each serial number of a item |  |
 
-# Barcode (NOT YET IMPLEMENTED)
+# ScanSerialNumberFragment (NOT YET IMPLEMENTED)
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
-| Takes ID number from Item to use in ScannableBarcode | ScannableBarcode |
+| Allow users to scan a serial number |  |
 
 # ScannableBarcode (NOT YET IMPLEMENTED)
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
 | Gets a scannable barcode from an item ID number |  AddEditItemFragment |
 
-# ScanSerialNumberFragment (NOT YET IMPLEMENTED)
-| Responsibility  | Collaborator |
-| ------------- | ------------- |
-| Allow users to scan a serial number |  |
-
 # ScanBarcodeFragment (NOT YET IMPLEMENTED)
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
 | Allow users to scan a barcode |  |
+
+# Barcode (NOT YET IMPLEMENTED)
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Takes ID number from Item to use in ScannableBarcode | ScannableBarcode |
