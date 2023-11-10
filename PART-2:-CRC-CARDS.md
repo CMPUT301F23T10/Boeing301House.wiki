@@ -17,13 +17,6 @@
 | Holds a profile's unique inventory | Inventory |
 | Creates and manages tags to add to their items in inventory | TagList |
 
-# AddEditItemFragment
-| Responsibility  | Collaborator |
-| ------------- | ------------- |
-| Should change the displayed data on the item by editing the item view and in turn list view | ItemListActivity and ItemViewActivity |
-| Adding should also be able to use the camera and scan QR codes | ScanSerialNumberFragment and ScanBarcodeFragment |
-| Changes Item object properties | Item |
-
 # ItemListActivity
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
@@ -34,6 +27,13 @@
 | User should be able to filter by description or make using search bar | Itself |
 | User should be able to add a new Item | AddEditItemFragment |
 | User should be able to long press to delete or add tags to multiple items at once | Itself |
+
+# AddEditItemFragment
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Should change the displayed data on the item by editing the item view and in turn list view | ItemListActivity and ItemViewActivity |
+| Adding should also be able to use the camera and scan QR codes | ScanSerialNumberFragment and ScanBarcodeFragment |
+| Changes Item object properties | Item |
 
 # ItemViewActivity
 | Responsibility  | Collaborator |
