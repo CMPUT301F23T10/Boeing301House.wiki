@@ -22,6 +22,7 @@ Welcome to Boeing301House
 
 ---
 # Project Part 3 Deliverables
-
+- [Storyboard and Mockup](../wiki/PART-3:-UI-STORYBOARD-MOCKUP)
+- [UML Diagram](../wiki/PART-3:-UML-DIAGRAM)
 ---
 [Google Java Standard](https://google.github.io/styleguide/javaguide.html) Used
