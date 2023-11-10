@@ -3,8 +3,7 @@
 # MainActivity
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
-| Show log in page | UserProfileActivity |
-| Display the list of items and the total cost | ItemListActivity |
+| Prompts user for username, shows in userprofile | Firebase and UserProfileActivity |
 
 # setUpProfileActivity (NOT YET IMPLEMENTED)
 | Responsibility  | Collaborator |
