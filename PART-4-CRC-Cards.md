@@ -48,6 +48,20 @@
 | Manage the addition and deletion of photos | AddEditImageAdapter |
 | Coordinate with Firebase for photo operations | DBConnection                |
 
+# AddEditImageAdapter
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Manage the display of images in RecyclerView | IDK WHERE  |
+| Handle user interactions with images     | ImageSelectListener       |
+| Load and display images using Glide      | AddEditImageAdapter |
+
+# AddEditInputHelper
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Validate user input fields and display errors   | AddEditFragment     |
+| Create and manage Material Date Picker           | AddEditFragment |
+| Display informational messages using Snackbar    | AddEditFragment  |
+
 # AddEditItemFragment
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
