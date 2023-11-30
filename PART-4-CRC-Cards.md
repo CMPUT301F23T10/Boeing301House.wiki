@@ -34,8 +34,14 @@
 | The model class for the add edit features | |
 | Adding tags to an array for the item | |
 | Removing a tag from an item | |
-| Adding images from camera app or gallery to firebase | addEditFragment, ItemViewActivity |
+| Adding images from camera app or gallery to firebase | AddEditFragment, ItemViewActivity |
 | Deleteing images from firebase and locally | addEditFragment, ItemViewActivity |
+
+# AddEditController
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Controls whether the state is adding or editing an object |  AddEditFragment |
+| 
 
 # AddEditItemFragment
 | Responsibility  | Collaborator |
