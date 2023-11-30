@@ -87,6 +87,9 @@
 # ScannerActivity
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
+| Manage camera setup and control                  | AddEditFragment |
+| Capture and analyze images for text recognition   | AddEditFragment |
+| Capture and analyze images for barcode scanning   | AddEditFragment |
 
 # ItemViewActivity
 | Responsibility  | Collaborator |
