@@ -1,1 +1,128 @@
-...
+# Project Part 4 CRC Cards
+
+# MainActivity
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Prompts user for username, shows in userprofile | Firebase and UserProfileActivity |
+
+# setUpProfileActivity (NOT YET IMPLEMENTED)
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Generate Unique user id during login | Profile <br> MainActivity |
+
+# Profile (NOT YET IMPLEMENTED)
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Contains user's user id | setUpProfileActivity |
+| Holds a profile's unique inventory | Inventory |
+| Creates and manages tags to add to their items in inventory | TagList |
+
+# ItemListActivity
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Should be able to see item details | ItemViewActivity |
+| User should be able to sort items through the sort menu (drop down..) | SortFragment |
+| User should also be able to filter items by date | FilterFragment |
+| User should be able to check out their profile | UserProfileActivity |
+| User should be able to filter by description or make using search bar | Itself |
+| User should be able to add a new Item | AddEditItemFragment |
+| User should be able to long press to delete or add tags to multiple items at once | Itself |
+
+# AddEditItemFragment
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Should change the displayed data on the item by editing the item view and in turn list view | ItemListActivity and ItemViewActivity |
+| Adding should also be able to use the camera and scan QR codes | ScanSerialNumberFragment and ScanBarcodeFragment |
+| Changes Item object properties | Item |
+
+# ItemViewActivity
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| User can go back to main page with back button | ItemListActivity |
+| User can edit details of current selected item using edit button | AddEditItemFragment |
+| User can delete current selected item | Itself |
+
+# UserProfileActivity 
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| User can update username | Firebase |
+| User can exit back to main page | ItemListActivity |
+
+# SortFragment
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Sorts ItemListActivity given the sort type specified by user | ItemListActivity |
+| Check Item object to determine Item attributes to be ordered | Item |
+
+# FilterMenuFragment (UNUSED)
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Filter the item list based on the selected filters |  |
+| User should be able to select multiple filters at once from filter menu |  |
+
+# FilterFragment
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Filters ItemListActivity given the date range specified by user | ItemListActivity |
+| Check Item object to determine Item date to be ordered | Item |
+
+# EditDateFragment (UNUSED)
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Allow users to edit date |  |
+
+# Inventory (NOT YET IMPLEMENTED)
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Contains filter controls | FilterController |
+| Contains sort controls | SortController |
+| Manages items | Item |
+
+# TagsFragment
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Add and delete tags from an item | Item |
+| Back button to return to ItemListActivity (if using long press mode) | ItemListActivity |
+| Back button to return to ItemViewActivity (if adding/editing an item) | ItemViewActivity |
+
+# Item (PARTIALLY IMPLEMENTED)
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Class that represents a item object | |
+| Used in ItemListActivity and ItemViewActivity | |
+| Holds item make | |
+| Holds item model | |
+| Holds item value | |
+| Holds item description | |
+| Holds item date | |
+| Holds item serial number | |
+| Holds item comment | |
+| Holds item picture |  |
+| Holds tags associated with item |  |
+| Holds unique item barcode | Barcode |
+| Holds unique item id number |  |
+
+# ScannableSerialNumber (NOT YET IMPLEMENTED)
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Interface to get each serial number of a item |  |
+
+# ScanSerialNumberFragment (NOT YET IMPLEMENTED)
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Allow users to scan a serial number |  |
+
+# ScannableBarcode (NOT YET IMPLEMENTED)
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Gets a scannable barcode from an item ID number |  AddEditItemFragment |
+
+# ScanBarcodeFragment (NOT YET IMPLEMENTED)
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Allow users to scan a barcode |  |
+
+# Barcode (NOT YET IMPLEMENTED)
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Takes ID number from Item to use in ScannableBarcode | ScannableBarcode |
