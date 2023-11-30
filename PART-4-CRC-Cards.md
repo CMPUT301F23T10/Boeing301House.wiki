@@ -69,6 +69,25 @@
 | Adding should also be able to use the camera and scan QR codes | ScanSerialNumberFragment and ScanBarcodeFragment |
 | Changes Item object properties | Item |
 
+# ImageSelectListener
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| On the image click behaviour | ItemViewActivity, AddEditFragment |
+
+# OnSelectListener
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| what | idk |
+
+# ScanTransform
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| not being used rn | |
+
+# ScannerActivity
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+
 # ItemViewActivity
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
