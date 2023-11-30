@@ -40,8 +40,13 @@
 # AddEditController
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
-| Controls whether the state is adding or editing an object |  AddEditFragment |
-| 
+| Manage the AddEdit screen logic  | Android Views (View)           |
+| Handle user input and interactions| AddEditImageAdapter            |
+| Manage communication with the database | DBConnection, AddEdit         |
+| Track and manage image-related data | AddEditImageAdapter |
+| Control the addition and removal of tags | AddEditInputHelper |
+| Manage the addition and deletion of photos | AddEditImageAdapter |
+| Coordinate with Firebase for photo operations | DBConnection                |
 
 # AddEditItemFragment
 | Responsibility  | Collaborator |
