@@ -10,7 +10,7 @@
 | ------------- | ------------- |
 | Generate Unique user id during login | Profile <br> MainActivity |
 
-# Profile (NOT YET IMPLEMENTED)
+# Profile
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
 | Contains user's user id | setUpProfileActivity |
@@ -27,6 +27,15 @@
 | User should be able to filter by description or make using search bar | Itself |
 | User should be able to add a new Item | AddEditItemFragment |
 | User should be able to long press to delete or add tags to multiple items at once | Itself |
+
+# AddEdit
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| The model class for the add edit features | |
+| Adding tags to an array for the item | |
+| Removing a tag from an item | |
+| Adding images from camera app or gallery to firebase | addEditFragment, ItemViewActivity |
+| Deleteing images from firebase and locally | addEditFragment, ItemViewActivity |
 
 # AddEditItemFragment
 | Responsibility  | Collaborator |
