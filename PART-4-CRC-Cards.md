@@ -110,22 +110,40 @@
 | Sorts ItemListActivity given the sort type specified by user | ItemListActivity |
 | Check Item object to determine Item attributes to be ordered | Item |
 
-# FilterMenuFragment (UNUSED)
-| Responsibility  | Collaborator |
-| ------------- | ------------- |
-| Filter the item list based on the selected filters |  |
-| User should be able to select multiple filters at once from filter menu |  |
-
 # FilterFragment
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
-| Filters ItemListActivity given the date range specified by user | ItemListActivity |
+| Display filter options to the user               | itself|
+| Allow the user to select date range and or tags           | itself |
+| Notify the listener when filter is confirmed     | OnFilterFragmentInteractionListener |
+| Display a dialog for filter options              | AlertDialog.Builder            |
+| Filter the item list based on the selected filters | ItemListActivity  |
+| User should be able to select multiple filters at once from filter menu | itself |
 | Check Item object to determine Item date to be ordered | Item |
 
-# EditDateFragment (UNUSED)
+# ItemList
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
-| Allow users to edit date |  |
+| Manage a list of {@link Item} objects             | ItemListController|
+| Handle filtering and sorting of the item list     | FilterFragment, SortFragment|
+| Calculate total estimated value of items          | ItemListActivity |
+| Remove selected items from the list locally and on firebase  | ItemListActivity, Item |
+| Clear filters applied to the item list            | ItemListController, ItemListActivity |
+| Sort the list of items based on specified criteria | ItemListController, ItemListActivity |
+
+# ItemListActivity
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Manage and display the list of items               | ItemRecyclerAdapter             |
+| Handle adding and editing of items                 | AddEditItemFragment             |
+| Establish and manage the connection to the database | DBConnection                    |
+| Apply filters to the list of items                  | FilterFragment                  |
+| Sort the list of items based on criteria            | SortFragment                    |
+| Manage tagging functionality during multi-selection | MultiTagFragment                |
+| Navigate to ItemViewActivity for detailed view      | ItemViewActivity                |
+| Navigate to UserProfileActivity for user profile    | UserProfileActivity             |
+| Interact with individual Item objects               | Item                            |
+| Manage business logic for ItemListActivity          | ItemListController              |
 
 # Inventory (NOT YET IMPLEMENTED)
 | Responsibility  | Collaborator |
