@@ -143,7 +143,66 @@
 | Navigate to ItemViewActivity for detailed view      | ItemViewActivity                |
 | Navigate to UserProfileActivity for user profile    | UserProfileActivity             |
 | Interact with individual Item objects               | Item                            |
-| Manage business logic for ItemListActivity          | ItemListController              |
+| Manage logic for ItemListActivity          | ItemListController              |
+
+# ItemListController
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Manage and control the item list data and operations  | ItemList                       |
+| Handle sorting functionality based on user input      | ItemList, SortFragment                       |
+| Handle filtering functionality based on user input    | ItemList, FilterFragment                       |
+| Calculate and provide the total estimated value       | ItemList, ItemListActivity                       |
+| Connect to and interact with the Firestore database   | DBConnection                   |
+| Add, edit, and remove items from the item list         | ItemList, Item, ItemListActivity                 |
+| Handle multi-selection of items in the item list      | ItemList, ItemRecyclerAdapter, ItemListActivity  |
+| Update the UI components based on changes in the data | ActivityBase                   |
+| Manage and control the RecyclerView adapter           | ItemRecyclerAdapter            |
+| Handle multi-tagging functionality during multi-select | Item, Tags                     |
+| Communicate with the UI through callbacks             | ActivityBase, OnCompleteListener |
+
+# ItemRecyclerAdapter
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+
+# MultiTagFragment
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Display a dialog for adding multiple tags, allows users to input tags through a dialog    | itself   |
+| Create and manage a ChipGroup for displaying tags       | ChipGroup, Chip                    |
+| Notify the hosting activity about tag interactions      | Item  |
+| Pass the added tags to the hosting activity upon confirmation | um not sure|
+
+# SortFragment
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+
+# SortOptions
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+
+# CarouselAdapter
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+
+# FullScreenImageActivity
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+
+# ItemViewActivity
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+
+# GoogleCSTask
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+
+# GoogleSearchThread
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+
+# SearchUIRunnable
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
 
 # Inventory (NOT YET IMPLEMENTED)
 | Responsibility  | Collaborator |
