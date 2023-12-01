@@ -179,18 +179,39 @@
 # SortOptions
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
+| Manage current sort order  | ItemListActivity                 |
+| Manage current sort type   | ItemListActivity                 |
+| Get list of sort types     | SortFragment |
+| Get index of sort type     | SortFragment |
 
 # CarouselAdapter
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
+| Load images into carousel using the download URLS  | AddEditFragment |
+| On image click it views the picture in a larger format | FullScreenImageActivity |
+| Create views for items in the carousel   | ItemViewActivity |
+| Display images in the carousel           | ItemViewActivity |
 
 # FullScreenImageActivity
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
+| Creates the full screen image view when the user clicks on a image | ImageViewActivity |
 
 # ItemViewActivity
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
+| Display details of a selected item               | Item, RecyclerView, ChipGroup |
+| Allow user to edit item details                  | AddEditItemFragment           |
+| Confirm changes and update the item in the list  | AddEditItemFragment, Item     |
+| Delete an item and update the list               | Item, ConfirmationDialog      |
+| Show a confirmation dialog for editing/deleting using alert dialogs  | Itself                 |
+| Handle image carousel interactions               | CarouselAdapter, FullscreenImageActivity |
+| Handle menu item interactions (Edit/Delete)      | AddEditItemFragment, ConfirmationDialog |
+| Delete images from Firebase storage              | FirebaseStorage, StorageReference |
+| Update UI when item details are edited           | ItemListActivity |
+| Handle cancellation of editing                   | AddEditItemFragment           |
+
+
 
 # GoogleCSTask
 | Responsibility  | Collaborator |
