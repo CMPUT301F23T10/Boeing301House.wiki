@@ -7,8 +7,9 @@
 
 ---
 ### Storyboard Screen Descriptions
-<img width="2815" alt="mockup" src="https://github.com/CMPUT301F23T10/Boeing301House/assets/51688965/b288e22d-2d32-4f6d-bd5f-c7dcd2a7872b">
+<img width="2815" alt="mockup" src="https://github.com/CMPUT301F23T10/Boeing301House/assets/51688965/19299773-c67f-406d-8e0c-d14f9eda101e">
+
 
 ### Storyboard Use Case Flows
+![storyboard](https://github.com/CMPUT301F23T10/Boeing301House/assets/51688965/d66cf869-42ee-48ba-b08f-2b1ae12a77cf)
 
-![301 APP PROTOTYPE_STORYBOARD](https://github.com/CMPUT301F23T10/Boeing301House/assets/51688965/e1e258cc-6231-4f46-a1ef-b3e596402a85)
