@@ -3,7 +3,7 @@
 # MainActivity
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
-| Prompts user for username, shows in userprofile | Firebase and UserProfileActivity |
+| Prompts user for username, shows in userprofile | DBConnection and UserProfileActivity |
 | Holds user log in info, user can change this | itself |
 | User preference of dark mode or light mode | all classes |
 
@@ -33,9 +33,9 @@
 # AddEdit
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
-| The model class for the add edit features | |
-| Adding tags to an array for the item | |
-| Removing a tag from an item | |
+| The model class for the add edit features | AddEditController |
+| Adding tags to an array for the item | ItemList |
+| Removing a tag from an item | AddEditController |
 | Adding images from camera app or gallery to firebase | AddEditFragment, ItemViewActivity |
 | Deleteing images from firebase and locally | addEditFragment, ItemViewActivity |
 
@@ -81,11 +81,6 @@
 | ------------- | ------------- |
 | what | idk |
 
-# ScanTransform
-| Responsibility  | Collaborator |
-| ------------- | ------------- |
-| not being used rn | |
-
 # ScannerActivity
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
@@ -103,7 +98,7 @@
 # UserProfileActivity 
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
-| User can update username | Firebase |
+| User can update username | DBConnection |
 | User can exit back to main page | ItemListActivity |
 
 # SortFragment
@@ -212,7 +207,7 @@
 | Show a confirmation dialog for editing/deleting using alert dialogs  | Itself  |
 | Handle image carousel interactions               | CarouselAdapter, FullscreenImageActivity |
 | Handle menu item interactions (Edit/Delete)      | AddEditItemFragment, ConfirmationDialog |
-| Delete images from Firebase storage              | FirebaseStorage, StorageReference |
+| Delete images from Firebase storage              | DBConnection, StorageReference |
 | Update UI when item details are edited           | ItemListActivity |
 | Handle cancellation of editing                   | AddEditItemFragment |
 
