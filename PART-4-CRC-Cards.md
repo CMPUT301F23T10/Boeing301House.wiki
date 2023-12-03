@@ -10,7 +10,7 @@
 # UserProfileActivity
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
-| Generate Unique user id during login | Profile <br> MainActivity |
+| Generate Unique user id during login and saves it in firebase | MainActivity, DBConnection |
 
 # Profile
 | Responsibility  | Collaborator |
