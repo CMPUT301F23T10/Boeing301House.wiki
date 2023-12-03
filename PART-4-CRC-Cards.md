@@ -4,8 +4,10 @@
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
 | Prompts user for username, shows in userprofile | Firebase and UserProfileActivity |
+| Holds user log in info, user can change this | itself |
+| User preference of dark mode or light mode | all classes |
 
-# setUpProfileActivity (NOT YET IMPLEMENTED)
+# UserProfileActivity
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
 | Generate Unique user id during login | Profile <br> MainActivity |
@@ -163,6 +165,8 @@
 # ItemRecyclerAdapter
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
+| Correctly displays items in the ItemListActivity | ItemListActivity |
+| Updates items details when displayed if they were edited | ItemListActivity, AddEditFragment, ItemList |
 
 # MultiTagFragment
 | Responsibility  | Collaborator |
@@ -170,17 +174,18 @@
 | Display a dialog for adding multiple tags, allows users to input tags through a dialog    | itself   |
 | Create and manage a ChipGroup for displaying tags       | ChipGroup, Chip                    |
 | Notify the hosting activity about tag interactions      | Item  |
-| Pass the added tags to the hosting activity upon confirmation | um not sure|
+| Pass the added tags to the hosting activity upon confirmation | ItemViewActivity |
 
 # SortFragment
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
+| Opens dialog to sort the items by date added, description, date, value, make, and tags | ItemListActivity, ItemList, Item |
 
 # SortOptions
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
-| Manage current sort order  | ItemListActivity                 |
-| Manage current sort type   | ItemListActivity                 |
+| Manage current sort order  | ItemListActivity |
+| Manage current sort type   | ItemListActivity |
 | Get list of sort types     | SortFragment |
 | Get index of sort type     | SortFragment |
 
@@ -204,79 +209,58 @@
 | Allow user to edit item details                  | AddEditItemFragment           |
 | Confirm changes and update the item in the list  | AddEditItemFragment, Item     |
 | Delete an item and update the list               | Item, ConfirmationDialog      |
-| Show a confirmation dialog for editing/deleting using alert dialogs  | Itself                 |
+| Show a confirmation dialog for editing/deleting using alert dialogs  | Itself  |
 | Handle image carousel interactions               | CarouselAdapter, FullscreenImageActivity |
 | Handle menu item interactions (Edit/Delete)      | AddEditItemFragment, ConfirmationDialog |
 | Delete images from Firebase storage              | FirebaseStorage, StorageReference |
 | Update UI when item details are edited           | ItemListActivity |
-| Handle cancellation of editing                   | AddEditItemFragment           |
+| Handle cancellation of editing                   | AddEditItemFragment |
 
 
-
-# GoogleCSTask
-| Responsibility  | Collaborator |
-| ------------- | ------------- |
 
 # GoogleSearchThread
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
+| Web scrapes when scanning a barcode | ScannerActivity, AddEditFragment, Item |
+| Sends results too interface where it is handled | OnSearchResultListener |
+
+# OnSearchResultListener
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Handles what to do with the Google search result | GoogleSearchThread, SearchUIRunnable |
 
 # SearchUIRunnable
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
+| Parses the search result title as h3 element then sends it using the interface | ScannerActivity, OnSearchResultListener,  ScannerActivity,  AddEditFragment, Item |
 
-# Inventory (NOT YET IMPLEMENTED)
-| Responsibility  | Collaborator |
-| ------------- | ------------- |
-| Contains filter controls | FilterController |
-| Contains sort controls | SortController |
-| Manages items | Item |
-
-# TagsFragment
+# Tags
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
 | Add and delete tags from an item | Item |
 | Back button to return to ItemListActivity (if using long press mode) | ItemListActivity |
 | Back button to return to ItemViewActivity (if adding/editing an item) | ItemViewActivity |
 
-# Item (PARTIALLY IMPLEMENTED)
+# Item
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
 | Class that represents a item object | |
 | Used in ItemListActivity and ItemViewActivity | |
-| Holds item make | |
-| Holds item model | |
-| Holds item value | |
-| Holds item description | |
-| Holds item date | |
-| Holds item serial number | |
-| Holds item comment | |
-| Holds item picture |  |
-| Holds tags associated with item |  |
-| Holds unique item barcode | Barcode |
-| Holds unique item id number |  |
+| Holds a items make, model, value, description, date added, serial number, comments, pictures, tags, barcode, and unique id number | ItemListAcitivty, AddEdit, AddEditFragment, ItemViewActivity, ItemList, SortFragment, SortOptions |
 
-# ScannableSerialNumber (NOT YET IMPLEMENTED)
+# ItemBuilder
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
-| Interface to get each serial number of a item |  |
+| 
 
-# ScanSerialNumberFragment (NOT YET IMPLEMENTED)
+# ActivityBase
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
-| Allow users to scan a serial number |  |
 
-# ScannableBarcode (NOT YET IMPLEMENTED)
+# DBConnection
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
-| Gets a scannable barcode from an item ID number |  AddEditItemFragment |
 
-# ScanBarcodeFragment (NOT YET IMPLEMENTED)
+# MainActivity
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
-| Allow users to scan a barcode |  |
-
-# Barcode (NOT YET IMPLEMENTED)
-| Responsibility  | Collaborator |
-| ------------- | ------------- |
-| Takes ID number from Item to use in ScannableBarcode | ScannableBarcode |
