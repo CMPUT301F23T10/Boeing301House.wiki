@@ -13,3 +13,7 @@
 ### Discussion:
 Finishing tests. Code cleanup pretty much done. Adding animations/transitions + splash screen.
 Need to finish UML + CRC. Presentation almost done, rehearse Tuesday. 
+<br>
+Tests we need to finish:
+ - item viewing/editing for photos, tags
+ - profile test (name change)
