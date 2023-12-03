@@ -245,22 +245,30 @@
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
 | Class that represents a item object | |
-| Used in ItemListActivity and ItemViewActivity | |
 | Holds a items make, model, value, description, date added, serial number, comments, pictures, tags, barcode, and unique id number | ItemListAcitivty, AddEdit, AddEditFragment, ItemViewActivity, ItemList, SortFragment, SortOptions |
 
 # ItemBuilder
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
-| 
+| Constructs a Item with the given parameters filled in by the user | Item, AddEditFragment |
+| Returns the fully built Item after setting all desired parameters | Item |
 
 # ActivityBase
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
+| Gives the base activities with addition functionality using SnackBar | idk |
 
 # DBConnection
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
+| A helper class for connecting to the database | Firebase |
+| Stores the unique user id in firebase so we can distinguish a user | UserProfileActivity |
+| Gets the unique users items associated with their user id | Firebase, ItemListActivity |
+
 
 # MainActivity
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
+| Holds the sign in functionality of a user | DBConnection |
+| Generates the unique user id upon first log in | DBConnection |
+| Sets the open preference to light mode, unless changed by user | UserProfileActivity |
