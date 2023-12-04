@@ -18,7 +18,7 @@ Welcome to Boeing301House
 - [UML Diagram](../wiki/PART-2:-UML-DIAGRAM)
 - [CRC Cards](../wiki/PART-2:-CRC-CARDS)
 - [Storyboard and Mockup](../wiki/PART-2:-UI-STORYBOARD-MOCKUP)
----
+
 
 ---
 # Project Part 3 Deliverables
@@ -26,7 +26,7 @@ Welcome to Boeing301House
 - [UML Diagram](../wiki/PART-3:-UML-DIAGRAM)
 ---
 
----
+
 # Project Part 4 Deliverables
 - [Storyboard and Mockup](../wiki/PART-3:-UI-STORYBOARD-MOCKUP)
 - [UML Diagram](https://github.com/CMPUT301F23T10/Boeing301House/wiki/PART-4:-UML-DIAGRAM)
