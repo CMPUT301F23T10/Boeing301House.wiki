@@ -53,7 +53,7 @@
 # AddEditImageAdapter
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
-| Manage the display of images in RecyclerView | IDK WHERE  |
+| Manage the display of images in RecyclerView | ItemViewActivity  |
 | Handle user interactions with images     | ImageSelectListener       |
 | Load and display images using Glide      | AddEditImageAdapter |
 
