@@ -30,5 +30,6 @@ Welcome to Boeing301House
 # Project Part 4 Deliverables
 - [Storyboard and Mockup](../wiki/PART-3:-UI-STORYBOARD-MOCKUP)
 - [UML Diagram](https://github.com/CMPUT301F23T10/Boeing301House/wiki/PART-4:-UML-DIAGRAM)
+- [CRC Cards](https://github.com/CMPUT301F23T10/Boeing301House/wiki/PART-4-CRC-Cards)
 ---
 [Google Java Standard](https://google.github.io/styleguide/javaguide.html) Used
