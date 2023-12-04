@@ -249,7 +249,7 @@
 # ActivityBase
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
-| Gives the base activities with addition functionality using SnackBar | idk |
+| Gives the base activities and allows the use of SnackBar | ItemListActivity |
 
 # DBConnection
 | Responsibility  | Collaborator |
