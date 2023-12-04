@@ -76,10 +76,10 @@
 | ------------- | ------------- |
 | On the image click behaviour | ItemViewActivity, AddEditFragment |
 
-# OnSelectListener
+# OnSuccessListener
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
-| what | idk |
+| Success listener for adding tags, called once a tag is added | AddEditFragment, MultiTagFragment |
 
 # ScannerActivity
 | Responsibility  | Collaborator |
@@ -211,8 +211,6 @@
 | Update UI when item details are edited           | ItemListActivity |
 | Handle cancellation of editing                   | AddEditItemFragment |
 
-
-
 # GoogleSearchThread
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
@@ -239,7 +237,7 @@
 # Item
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
-| Class that represents a item object | |
+| Class that represents a item object | ItemBuilder |
 | Holds a items make, model, value, description, date added, serial number, comments, pictures, tags, barcode, and unique id number | ItemListAcitivty, AddEdit, AddEditFragment, ItemViewActivity, ItemList, SortFragment, SortOptions |
 
 # ItemBuilder
@@ -260,10 +258,24 @@
 | Stores the unique user id in firebase so we can distinguish a user | UserProfileActivity |
 | Gets the unique users items associated with their user id | Firebase, ItemListActivity |
 
-
 # MainActivity
 | Responsibility  | Collaborator |
 | ------------- | ------------- |
 | Holds the sign in functionality of a user | DBConnection |
 | Generates the unique user id upon first log in | DBConnection |
 | Sets the open preference to light mode, unless changed by user | UserProfileActivity |
+
+# OnCompleteListener 
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Listener interface (mainly) for database operations | DBConnection |
+
+# OnItemClickListener
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Item click listener for the recycler view | ItemListActivity |
+
+# OnItemLongClickListener
+| Responsibility  | Collaborator |
+| ------------- | ------------- |
+| Item long click listener for RecyclerView | ItemListActivity |
